@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Boulangerie artisanale",
+    "text": "La Boulangerie Dupont est une entreprise familiale fondee en 1998 a Lyon. Nous confectionnons pains, viennoiseries et patisseries a partir de farines locales. Notre equipe de 8 personnes recrute actuellement un apprenti et prepare l'ouverture d'une seconde boutique dans le quartier de la Croix-Rousse."
+  },
+  {
+    "name": "Agence web",
+    "text": "Pixel & Co est une agence web nantaise creee en 2015. Nous accompagnons les PME dans leur transformation digitale : sites vitrines, e-commerce et applications sur mesure. Forte de 25 collaborateurs, l'agence a double son chiffre d'affaires en deux ans et vient d'ouvrir un bureau a Rennes."
+  },
+  {
+    "name": "Cabinet comptable",
+    "text": "Fondee en 1987, la societe Comptexpert regroupe une centaine d'experts-comptables et juristes repartis sur cinq sites en France. Nous accompagnons plus de 3000 clients, des artisans aux grands groupes, sur la comptabilite, la paie et le conseil fiscal. Nous investissons fortement dans l'automatisation de nos processus."
+  },
+  {
+    "name": "Startup foodtech",
+    "text": "GreenBox est une jeune pousse parisienne lancee en 2022 qui propose des paniers repas equilibres livres au bureau. Notre equipe de 12 personnes vient de boucler une levee de fonds d'amorcage de 1,5 million d'euros pour accelerer son developpement dans les grandes villes francaises."
+  }
+]
